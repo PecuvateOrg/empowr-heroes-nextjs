@@ -39,7 +39,7 @@ jobs:
       # one — either bump netlify.toml to 22 or add a type stripper.
       - uses: actions/setup-node@v4
         with:
-          node-version: "22"
+          node-version: "24"
           cache: npm
           cache-dependency-path: src/package-lock.json
 
