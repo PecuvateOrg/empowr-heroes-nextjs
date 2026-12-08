@@ -13,7 +13,7 @@ export default function ChampionHeroPage() {
         <div className="td-hero-inner">
           <Link href="/tiers" className="back-btn">← Back to Hero Tiers</Link>
           <div className="td-emoji-lg">🏆</div>
-          <div className="td-tier-name">Champion Hero</div>
+          <h1 className="td-tier-name">Champion Hero</h1>
           <div className="td-tier-price">£250/month</div>
           <div className="td-tagline"><strong>Lead the movement</strong> — your leadership support contributes to organisational sustainability and strategic development.</div>
         </div>

@@ -18,9 +18,9 @@ export default async function ProjectsPage() {
     <main className="page-content page-become">
       <div className="wrap">
         <div className="callout callout-hero">
-          <div style={{ fontSize: '1.2rem', fontWeight: 900, color: 'var(--blue)', marginBottom: '0.5rem' }}>
+          <h1 style={{ fontSize: '1.2rem', fontWeight: 900, color: 'var(--blue)', marginBottom: '0.5rem' }}>
             Back Something Real 🎯
-          </div>
+          </h1>
           💡 Instead of a general contribution, choose a specific project to support — and see exactly what your gift makes possible.
         </div>
 

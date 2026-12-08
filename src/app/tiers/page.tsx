@@ -20,7 +20,7 @@ export default async function TiersPage({
     <main className="page-content page-tiers">
       <div className="wrap">
         <div className="tiers-intro">
-          <h2 className="h2">Understanding Your Impact</h2>
+          <h1 className="h2">Understanding Your Impact</h1>
           {projectInfo ? (
             <p className="body">{projectInfo.emoji} Supporting <strong>{projectInfo.name}</strong> — choose the tier that feels right for you.</p>
           ) : (

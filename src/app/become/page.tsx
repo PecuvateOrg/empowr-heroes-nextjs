@@ -24,16 +24,16 @@ export default async function BecomePage({
       <div className="wrap">
         {projectInfo ? (
           <div className="callout callout-hero">
-            <div style={{ fontSize: '1.2rem', fontWeight: 900, color: 'var(--blue)', marginBottom: '0.5rem' }}>
+            <h1 style={{ fontSize: '1.2rem', fontWeight: 900, color: 'var(--blue)', marginBottom: '0.5rem' }}>
               {projectInfo.emoji} Supporting {projectInfo.name}
-            </div>
+            </h1>
             Choose how you'd like to back this project — as a monthly Hero or with a one-off gift. Your contribution will be counted toward <strong>{projectInfo.name}</strong>.
           </div>
         ) : (
           <div className="callout callout-hero">
-            <div style={{ fontSize: '1.2rem', fontWeight: 900, color: 'var(--blue)', marginBottom: '0.5rem' }}>
+            <h1 style={{ fontSize: '1.2rem', fontWeight: 900, color: 'var(--blue)', marginBottom: '0.5rem' }}>
               Welcome, Empowr Hero 🏆
-            </div>
+            </h1>
             💡 Thanks for supporting <strong>Empowr's mission of lifelong wellbeing through experiential learning</strong>.
             You're about to support something powerful — action-based healing in real communities.
           </div>

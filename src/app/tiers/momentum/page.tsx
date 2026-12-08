@@ -13,7 +13,7 @@ export default function MomentumHeroPage() {
         <div className="td-hero-inner">
           <Link href="/tiers" className="back-btn">← Back to Hero Tiers</Link>
           <div className="td-emoji-lg">🚀</div>
-          <div className="td-tier-name">Momentum Hero</div>
+          <h1 className="td-tier-name">Momentum Hero</h1>
           <div className="td-tier-price">£25/month</div>
           <div className="td-tagline"><strong>Build momentum for growth</strong> — your support contributes to the practical infrastructure that enables sessions to happen consistently.</div>
         </div>

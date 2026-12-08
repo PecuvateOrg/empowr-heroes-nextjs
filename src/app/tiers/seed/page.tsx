@@ -13,7 +13,7 @@ export default function SeedHeroPage() {
         <div className="td-hero-inner">
           <Link href="/tiers" className="back-btn">← Back to Hero Tiers</Link>
           <div className="td-emoji-lg">🌱</div>
-          <div className="td-tier-name">Seed Hero</div>
+          <h1 className="td-tier-name">Seed Hero</h1>
           <div className="td-tier-price">£10/month</div>
           <div className="td-tagline"><strong>Plant the seeds of change</strong> — your contribution helps keep our sessions affordable and accessible.</div>
         </div>
