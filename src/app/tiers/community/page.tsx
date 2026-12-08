@@ -13,7 +13,7 @@ export default function CommunityHeroPage() {
         <div className="td-hero-inner">
           <Link href="/tiers" className="back-btn">← Back to Hero Tiers</Link>
           <div className="td-emoji-lg">🫂</div>
-          <div className="td-tier-name">Community Hero</div>
+          <h1 className="td-tier-name">Community Hero</h1>
           <div className="td-tier-price">£50/month</div>
           <div className="td-tagline"><strong>Power community transformation</strong> — your support helps us expand our reach, enabling us to bring programs to new venues, schools and communities.</div>
         </div>

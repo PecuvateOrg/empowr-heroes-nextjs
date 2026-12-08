@@ -13,7 +13,7 @@ export default function OneTimeHeroPage() {
         <div className="td-hero-inner">
           <Link href="/tiers" className="back-btn">← Back to Hero Tiers</Link>
           <div className="td-emoji-lg">💝</div>
-          <div className="td-tier-name">One-Time Hero Contribution</div>
+          <h1 className="td-tier-name">One-Time Hero Contribution</h1>
           <div className="td-tier-price">Your Choice</div>
           <div className="td-tagline"><strong>Make a one-off impact</strong> — every contribution, no matter the size, supports our mission.</div>
         </div>
