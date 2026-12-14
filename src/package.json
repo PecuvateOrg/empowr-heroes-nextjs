@@ -12,6 +12,7 @@
     "verify:ownership": "node --test ../ops/scripts/verify-event-ownership.ts"
   },
   "dependencies": {
+    "@netlify/blobs": "^11.1.13",
     "@notionhq/client": "^5.16.0",
     "next": "16.4.5",
     "posthog-js": "^1.392.0",
@@ -21,6 +22,7 @@
     "stripe": "^21.0.1"
   },
   "devDependencies": {
+    "@netlify/edge-functions": "^5.0.0",
     "@netlify/plugin-nextjs": "^5.15.9",
     "@types/node": "^20",
     "@types/react": "^19",
