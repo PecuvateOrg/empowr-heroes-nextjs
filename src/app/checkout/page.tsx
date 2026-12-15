@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { notFound } from 'next/navigation'
+import { redirect } from 'next/navigation'
 import CheckoutConfirm from '@/components/CheckoutConfirm'
 import { TIERS, type TierKey } from '@/lib/tiers'
 import { PROJECTS, type ProjectKey } from '@/lib/projects'
@@ -17,7 +17,8 @@ export default async function CheckoutPage({
   const { tier, project } = await searchParams
   const tierInfo = tier ? TIERS[tier as keyof typeof TIERS] : null
 
-  if (!tierInfo) notFound()
+  // No (or unknown) tier: send people and crawlers to the tier picker, not a 404.
+  if (!tierInfo) redirect(project && project in PROJECTS ? `/become?project=${project}` : '/become')
 
   // Project is supplementary context, not a required param — an unknown or
   // missing slug just means "no project", never a 404.
